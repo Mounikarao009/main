@@ -1,1 +1,10 @@
-hey hello
+pipeline {
+  agent any
+  stages {
+    stage ('clone') {
+      steps{
+      git branch: 'main', url: 'https://github.com/Mounikarao009/main.git'
+    }
+  }
+}
+}
